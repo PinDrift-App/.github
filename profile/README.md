@@ -57,7 +57,7 @@ Once installed, the iPhone app holds and moves the location on the phone by itse
 
 This org is the public home for PinDrift's update feed and release notes. The builds are served from pindrift.app. The application source is not public.
 
-Published by **Drift Software LLC**, a US software publisher of desktop and iOS location-simulation tools.
+Published by **PinDrift**.
 
 ### Intended use
 
